@@ -1,0 +1,53 @@
+*{
+    box-sizing: border-box;
+  }
+  header{
+    background-color: powderblue;
+    padding: 50px;
+    text-align: center;
+    font-size: 30px;
+  }
+  h2{
+    text-align: center;
+    /* margin-left: 500px; */
+  }
+  .flex,.flex2{
+    display: flex;
+  }
+
+  nav{
+   
+    width: 20%;
+    /* height: 400px; */
+    text-align: center;
+  }
+  main{
+    width: 80%;
+    /* height: 400px; */
+    /* display: flex; */
+  }
+ button{
+background-color: powderblue;
+border-radius: 40px;
+width: 70%;
+margin-top: 30px;
+/* outline: 2px solid red; */
+padding: 0px;
+}
+button:hover{
+    background-color: white;
+    color: blue;
+}
+button:active{
+    color: red;
+}
+a{  
+ width: 100%;
+ display:block;
+ /* outline: 2px solid blue; */
+ padding: 10px;
+ border-radius: 40px;
+}
+img{
+    width: 650px;
+}
